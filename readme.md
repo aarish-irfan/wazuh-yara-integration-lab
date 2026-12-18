@@ -62,7 +62,7 @@ Three custom YARA rules were authored in [`rules/custom_rules.yar`](rules/custom
 ## 📸 Key Evidence
 
 ### Wazuh Dashboard Alerts (`rule.groups:yara`)
-![Wazuh Dashboard Alerts](screenshots/06_dashboard_custom_yara_alerts.png)
+![Wazuh Dashboard Alerts](screenshots/06_dashboard_custom_yara_alerts.png.JPG)
 
 ### `wazuh-logtest` Decoder & Rule Engine Verification
 ![wazuh-logtest Verification](screenshots/07_wazuh_logtest_verification.png)
