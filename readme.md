@@ -94,7 +94,7 @@ wazuh-yara-integration-lab/
     └── 07_wazuh_logtest_verification.png
 ```
 
-📄 **Full Lab Report:** [Task_03_YARA_Wazuh_Integration.pdf](report/Task_03_YARA_Wazuh_Integration.pdf)
+📄 **Full Lab Report:** [YARA_Wazuh_Integration.pdf](report/Custom%20YARA%20Rule%20%2B%20Wazuh%20Integration.pdf)
 
 ---
 
