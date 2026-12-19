@@ -98,4 +98,6 @@ wazuh-yara-integration-lab/
 
 ---
 
-**Author:** Muhammad Aarish
+## 👤 Author
+
+**Muhammad Aarish**
